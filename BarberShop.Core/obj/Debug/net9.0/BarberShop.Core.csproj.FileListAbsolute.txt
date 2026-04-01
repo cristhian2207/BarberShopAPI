@@ -1,0 +1,24 @@
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\bin\Debug\net9.0\BarberShop.Core.deps.json
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\bin\Debug\net9.0\BarberShop.Core.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\bin\Debug\net9.0\BarberShop.Core.pdb
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.csproj.AssemblyReference.cache
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.AssemblyInfoInputs.cache
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.AssemblyInfo.cs
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.csproj.CoreCompileInputs.cache
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\refint\BarberShop.Core.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.pdb
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\ref\BarberShop.Core.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\bin\Debug\net9.0\BarberShop.Core.deps.json
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\bin\Debug\net9.0\BarberShop.Core.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\bin\Debug\net9.0\BarberShop.Core.pdb
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.csproj.AssemblyReference.cache
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.AssemblyInfoInputs.cache
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.AssemblyInfo.cs
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.csproj.CoreCompileInputs.cache
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\refint\BarberShop.Core.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\BarberShop.Core.pdb
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.Core\obj\Debug\net9.0\ref\BarberShop.Core.dll

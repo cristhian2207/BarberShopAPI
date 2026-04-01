@@ -1,0 +1,34 @@
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.AssemblyInfoInputs.cache
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.AssemblyInfo.cs
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.DAL.deps.json
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.DAL.runtimeconfig.json
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.DAL.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.DAL.pdb
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.Core.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.Core.pdb
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.csproj.AssemblyReference.cache
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberSh.D5D89637.Up2Date
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\refint\BarberShop.DAL.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.pdb
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.genruntimeconfig.cache
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\ref\BarberShop.DAL.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.csproj.AssemblyReference.cache
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.AssemblyInfoInputs.cache
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.AssemblyInfo.cs
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\refint\BarberShop.DAL.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.pdb
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.DAL.deps.json
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.DAL.runtimeconfig.json
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.DAL.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.DAL.pdb
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.Core.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\bin\Debug\net9.0\BarberShop.Core.pdb
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberSh.D5D89637.Up2Date
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\BarberShop.DAL.genruntimeconfig.cache
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.DLL\obj\Debug\net9.0\ref\BarberShop.DAL.dll

@@ -1,0 +1,22 @@
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\bin\Debug\net9.0\BarberShop.BLL.deps.json
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\bin\Debug\net9.0\BarberShop.BLL.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\bin\Debug\net9.0\BarberShop.BLL.pdb
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.AssemblyInfoInputs.cache
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.AssemblyInfo.cs
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\refint\BarberShop.BLL.dll
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.pdb
+C:\Users\Cristhian Taveras\source\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\ref\BarberShop.BLL.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\bin\Debug\net9.0\BarberShop.BLL.deps.json
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\bin\Debug\net9.0\BarberShop.BLL.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\bin\Debug\net9.0\BarberShop.BLL.pdb
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.AssemblyInfoInputs.cache
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.AssemblyInfo.cs
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\refint\BarberShop.BLL.dll
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\BarberShop.BLL.pdb
+C:\Users\Cristhian Taveras\Desktop\Cosas de Kretean\repos\BarberShopAPI\BarberShop.BLL\obj\Debug\net9.0\ref\BarberShop.BLL.dll
